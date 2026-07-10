@@ -34,7 +34,7 @@
 
             <div class="wishes-section">
                 <h2>Birthday Wishes</h2>
-                <textarea id="wish" placeholder="Write your birthday wish here..."></textarea>
+                <textarea id="wish" placeholder="Write your birthday wish here...">Wish you all the best</textarea>
                 <button class="btn-primary" onclick="addWish()">Add Wish</button>
             </div>
 
@@ -52,11 +52,11 @@
                 <h3>Birthday Details</h3>
                 <div class="info-group">
                     <label>Birthday Date:</label>
-                    <input type="date" id="birthdayDate" onchange="calculateAge()">
+                    <input type="date" id="birthdayDate" value="2001-11-11" onchange="calculateAge()">
                 </div>
                 <div class="info-group">
                     <label>Name:</label>
-                    <input type="text" id="personName" placeholder="Enter name">
+                    <input type="text" id="personName" value="Dilovan" placeholder="Enter name">
                 </div>
                 <button class="btn-primary" onclick="updateInfo()">Update Info</button>
                 <div id="ageDisplay" class="age-display"></div>
@@ -69,4 +69,3 @@
     <script src="script.js"></script>
 </body>
 </html>
-# hmm
